@@ -5,21 +5,21 @@
 class DejaVu < Formula
   desc "Search Claude Code, Codex and Cursor session history locally"
   homepage "https://vshulcz.github.io/deja-vu/"
-  version "0.25.0"
+  version "0.25.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/vshulcz/deja-vu/releases/download/v0.25.0/deja-vu_0.25.0_darwin_amd64.tar.gz"
-      sha256 "fb97bacec250c2b2d5ee9e1ab76afbe4f7b192af49469526f8f87f3019b231de"
+      url "https://github.com/vshulcz/deja-vu/releases/download/v0.25.1/deja-vu_0.25.1_darwin_amd64.tar.gz"
+      sha256 "9111311dd32ae69995ce4bc0ec268f972f65864e093b5c584242901a0d1bf616"
 
       define_method(:install) do
         bin.install "deja"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/vshulcz/deja-vu/releases/download/v0.25.0/deja-vu_0.25.0_darwin_arm64.tar.gz"
-      sha256 "36b4d3b8553af6906e5c3aa35abda576e10542969439c13c414709f7fd22bc33"
+      url "https://github.com/vshulcz/deja-vu/releases/download/v0.25.1/deja-vu_0.25.1_darwin_arm64.tar.gz"
+      sha256 "ee509e48d4837b8700bebf4f3d09accb5f04ef15ba99ffa260b8db8db710936f"
 
       define_method(:install) do
         bin.install "deja"
@@ -29,15 +29,15 @@ class DejaVu < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/vshulcz/deja-vu/releases/download/v0.25.0/deja-vu_0.25.0_linux_amd64.tar.gz"
-      sha256 "3a95763c34884cb26b322157b3a56a8b4b675eb39f979ea5c54e927092689b72"
+      url "https://github.com/vshulcz/deja-vu/releases/download/v0.25.1/deja-vu_0.25.1_linux_amd64.tar.gz"
+      sha256 "06fc206345fd11be884d78c9e0f87b080f8b64482131b6aac09e4d666f58acfc"
       define_method(:install) do
         bin.install "deja"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/vshulcz/deja-vu/releases/download/v0.25.0/deja-vu_0.25.0_linux_arm64.tar.gz"
-      sha256 "605a54d0b67bac840d5bdfc4d7c045792507b20f7f545dde23229b5dae62a581"
+      url "https://github.com/vshulcz/deja-vu/releases/download/v0.25.1/deja-vu_0.25.1_linux_arm64.tar.gz"
+      sha256 "8fbf9b0b3966caf3ecb54db33023b6b29cfd353a05506d84a0d190f99bb26c10"
       define_method(:install) do
         bin.install "deja"
       end
